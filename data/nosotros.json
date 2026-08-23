@@ -1,0 +1,24 @@
+{
+  "insignias": [
+    {
+      "icono": "usuarios",
+      "titulo": "Oportunidades para mujeres",
+      "texto": "Promovemos un ambiente laboral inclusive, brindando oportunidades de empleo principalmente a mujeres, contribuyendo con el empoderamiento femenino."
+    },
+    {
+      "icono": "manosCorazon",
+      "titulo": "Compromiso con la comunidad",
+      "texto": "Creemos que el crecimiento de nuestra empresa debe generar un impacto positivo, apoyando el desarrollo económico y personal."
+    },
+    {
+      "icono": "cohete",
+      "titulo": "Apoyo a emprendedoras",
+      "texto": "Gracias al respaldo de una ONG alemana, adquirimos una fermentadora para impulsar un proyecto de maquila social dirigido a mujeres."
+    },
+    {
+      "icono": "escudoVerificado",
+      "titulo": "Fortalecimiento de emprendimientos",
+      "texto": "Ofreceremos un proceso de fermentación seguro y de calidad, ayudando a reducir pérdidas y fortaleciendo emprendimientos regionales."
+    }
+  ]
+}

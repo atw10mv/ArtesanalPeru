@@ -1,0 +1,38 @@
+[
+  {
+    "imagen": "images/banner-1.png",
+    "etiqueta": "100 % Natural",
+    "titulo": "Alimentos artesanales para una vida más saludable",
+    "texto": "Descubre yogures, kéfir, mermeladas y la línea Vivo Verde, elaborados con ingredientes naturales y sin conservantes ni aditivos artificiales.",
+    "textoBoton": "Ver Catálogo",
+    "pagina": "catalogo",
+    "esExterno": false
+  },
+  {
+    "imagen": "images/banner-2.png",
+    "etiqueta": "Nuestra Historia",
+    "titulo": "Un emprendimiento que nació por amor y bienestar",
+    "texto": "Artesanal Perú nació en 2023 con el propósito de ofrecer alimentos naturales y saludables para toda la familia, inspirados en una historia de esfuerzo y compromiso.",
+    "textoBoton": "Conócenos",
+    "pagina": "nosotros",
+    "esExterno": false
+  },
+  {
+    "imagen": "images/banner-3.png",
+    "etiqueta": "Nuestros Clientes",
+    "titulo": "La confianza de quienes disfrutan lo natural",
+    "texto": "Conoce las experiencias de nuestros clientes y descubre por qué cada vez más familias eligen productos artesanales elaborados con ingredientes de calidad.",
+    "textoBoton": "Ver Testimonios",
+    "pagina": "inicio#testimonios",
+    "esExterno": false
+  },
+  {
+    "imagen": "images/banner-4.png",
+    "etiqueta": "Comunidad Artesanal Perú",
+    "titulo": "Únete a nuestra comunidad",
+    "texto": "Recibe promociones, recetas saludables, novedades y conoce primero nuestros nuevos productos a través de nuestro canal de WhatsApp.",
+    "textoBoton": "Unirme al Canal",
+    "pagina": "https://whatsapp.com/channel/artesanalperu",
+    "esExterno": true
+  }
+]

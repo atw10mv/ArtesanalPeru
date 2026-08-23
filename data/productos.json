@@ -1,0 +1,414 @@
+{
+  "productos": [
+    {
+      "id": "yogurt-fresa",
+      "nombre": "Yogurt de Fresa",
+      "categoria": "yogures",
+      "imagen": "images/fresa - 500ml.png",
+      "galeria": [
+        "images/fresa - 500ml.png",
+        "images/fresa - 1L.png"
+      ],
+      "descripcion": "Yogur artesanal elaborado con leche fresca y fresa natural, endulzado con estevia y libre de conservantes.",
+      "eslogan": "100 % natural • Sin conservantes • Endulzado con estevia",
+      "precio": 12.0,
+      "beneficios": [
+        "Elaborado con fruta natural",
+        "Fermentos vivos que favorecen la microbiota",
+        "Sin conservantes ni colorantes",
+        "Endulzado con estevia"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "500 ml",
+          "precio": 12.0,
+          "imagen": "images/fresa - 500ml.png"
+        },
+        {
+          "etiqueta": "1 litro",
+          "precio": 20.0,
+          "imagen": "images/fresa - 1L.png"
+        }
+      ]
+    },
+    {
+      "id": "yogurt-arandano",
+      "nombre": "Yogurt de Arándano",
+      "categoria": "yogures",
+      "imagen": "images/arandano - 500ml.png",
+      "galeria": [
+        "images/arandano - 500ml.png",
+        "images/arandano - 1L.png"
+      ],
+      "descripcion": "Yogur artesanal con arándanos naturales, elaborado sin aditivos artificiales y endulzado con estevia.",
+      "eslogan": "Fuente natural de antioxidantes",
+      "precio": 13.0,
+      "beneficios": [
+        "Preparado con arándanos naturales",
+        "Fermentos vivos beneficiosos",
+        "Sin conservantes ni saborizantes artificiales",
+        "Endulzado con estevia"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "500 ml",
+          "precio": 13.0,
+          "imagen": "images/arandano - 500ml.png"
+        },
+        {
+          "etiqueta": "1 litro",
+          "precio": 22.0,
+          "imagen": "images/arandano - 1L.png"
+        }
+      ]
+    },
+    {
+      "id": "yogurt-mango",
+      "nombre": "Yogurt de Mango",
+      "categoria": "yogures",
+      "imagen": "images/mango - 500ml.png",
+      "galeria": [
+        "images/mango - 500ml.png",
+        "images/mango - 1L.png"
+      ],
+      "descripcion": "Yogur artesanal preparado con mango natural, de textura cremosa y sabor tropical, libre de conservantes.",
+      "eslogan": "Fruta natural en cada porción",
+      "precio": 12.0,
+      "beneficios": [
+        "Mango natural seleccionado",
+        "Fermentos vivos",
+        "Sin colorantes ni conservantes",
+        "Endulzado con estevia"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "500 ml",
+          "precio": 12.0,
+          "imagen": "images/mango - 500ml.png"
+        },
+        {
+          "etiqueta": "1 litro",
+          "precio": 20.0,
+          "imagen": "images/mango - 1L.png"
+        }
+      ]
+    },
+    {
+      "id": "yogurt-higo",
+      "nombre": "Yogurt de Higo",
+      "categoria": "yogures",
+      "imagen": "images/higo - 500ml.png",
+      "galeria": [
+        "images/higo - 500ml.png",
+        "images/higo - 1L.png"
+      ],
+      "descripcion": "Yogur artesanal elaborado con higos naturales, ofreciendo un sabor delicado y una nutrición saludable.",
+      "eslogan": "Elaborado con ingredientes 100 % naturales",
+      "precio": 12.0,
+      "beneficios": [
+        "Higos naturales",
+        "Fermentos vivos para la salud digestiva",
+        "Sin aditivos químicos",
+        "Endulzado con estevia"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "500 ml",
+          "precio": 12.0,
+          "imagen": "images/higo - 500ml.png"
+        },
+        {
+          "etiqueta": "1 litro",
+          "precio": 20.0,
+          "imagen": "images/higo - 1L.png"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-fresa",
+      "nombre": "Mermelada de Fresa",
+      "categoria": "mermeladas",
+      "imagen": "images/mermelada fresa - 250g.png",
+      "galeria": [
+        "images/mermelada fresa - 250g.png",
+        "images/mermelada fresa - 500g.png"
+      ],
+      "descripcion": "Mermelada artesanal elaborada con fresa natural, conservando el sabor y aroma de la fruta.",
+      "eslogan": "100 % fruta • Sin conservantes",
+      "precio": 15.0,
+      "beneficios": [
+        "Elaborada con fruta natural",
+        "Sin conservantes ni colorantes",
+        "Cocción artesanal",
+        "Sabor auténtico de la fruta"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "250 g",
+          "precio": 15.0,
+          "imagen": "images/mermelada fresa - 250g.png"
+        },
+        {
+          "etiqueta": "500 g",
+          "precio": 26.0,
+          "imagen": "images/mermelada fresa - 500g.png"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-higo",
+      "nombre": "Mermelada de Higo",
+      "categoria": "mermeladas",
+      "imagen": "images/mermelada higo - 250g.png",
+      "galeria": [
+        "images/mermelada higo - 250g.png",
+        "images/mermelada higo - 500g.png"
+      ],
+      "descripcion": "Mermelada artesanal preparada con higos naturales, de sabor intenso y textura suave.",
+      "eslogan": "Elaboración artesanal con fruta natural",
+      "precio": 17.0,
+      "beneficios": [
+        "Higos naturales seleccionados",
+        "Sin conservantes ni aditivos",
+        "Cocción artesanal",
+        "Sabor intenso y natural"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "250 g",
+          "precio": 17.0,
+          "imagen": "images/mermelada higo - 250g.png"
+        },
+        {
+          "etiqueta": "500 g",
+          "precio": 30.0,
+          "imagen": "images/mermelada higo - 500g.png"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-piña",
+      "nombre": "Mermelada de Piña",
+      "categoria": "mermeladas",
+      "imagen": "images/mermelada piña - 250g.png",
+      "galeria": [
+        "images/mermelada piña - 250g.png",
+        "images/mermelada piña - 500g.png"
+      ],
+      "descripcion": "Mermelada artesanal elaborada con piña natural, resaltando su frescura y dulzura.",
+      "eslogan": "Fruta natural en cada cucharada",
+      "precio": 18.0,
+      "beneficios": [
+        "Piña natural seleccionada",
+        "Sin conservantes ni colorantes",
+        "Cocción artesanal",
+        "Sabor fresco y natural"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "250 g",
+          "precio": 18.0,
+          "imagen": "images/mermelada piña - 250g.png"
+        },
+        {
+          "etiqueta": "500 g",
+          "precio": 32.0,
+          "imagen": "images/mermelada piña - 500g.png"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-arandano",
+      "nombre": "Mermelada de Arándano",
+      "categoria": "mermeladas",
+      "imagen": "images/mermelada arandano - 250g.png",
+      "galeria": [
+        "images/mermelada arandano - 250g.png",
+        "images/mermelada arandano - 500g.png"
+      ],
+      "descripcion": "Mermelada artesanal elaborada con arándanos naturales, conservando su sabor y propiedades.",
+      "eslogan": "Rica en antioxidantes naturales",
+      "precio": 17.0,
+      "beneficios": [
+        "Arándanos naturales",
+        "Fuente de antioxidantes",
+        "Sin conservantes ni colorantes",
+        "Cocción artesanal"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "250 g",
+          "precio": 17.0,
+          "imagen": "images/mermelada arandano - 250g.png"
+        },
+        {
+          "etiqueta": "500 g",
+          "precio": 30.0,
+          "imagen": "images/mermelada arandano - 500g.png"
+        }
+      ]
+    },
+    {
+      "id": "kefir-original",
+      "nombre": "Kéfir Original",
+      "categoria": "kefir",
+      "imagen": "images/kefir original - 500ml.png",
+      "galeria": [
+        "images/kefir original - 500ml.png",
+        "images/kefir original - 1L.png"
+      ],
+      "descripcion": "Bebida fermentada elaborada artesanalmente con fermentos vivos, ideal para contribuir al equilibrio de la microbiota.",
+      "eslogan": "100 % natural • Fermentación artesanal",
+      "precio": 16.0,
+      "beneficios": [
+        "Fermentos vivos beneficiosos",
+        "Favorece la salud digestiva",
+        "Sin conservantes ni aditivos artificiales",
+        "Elaborado mediante fermentación natural"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "500 ml",
+          "precio": 16.0,
+          "imagen": "images/kefir original - 500ml.png"
+        },
+        {
+          "etiqueta": "1 litro",
+          "precio": 28.0,
+          "imagen": "images/kefir original - 1L.png"
+        }
+      ]
+    },
+    {
+      "id": "helado-fresa",
+      "nombre": "Helado de Yogur con Fresa",
+      "categoria": "helados",
+      "imagen": "images/helado-fresa.png",
+      "galeria": [
+        "images/helado-fresa.png",
+        "images/helado fresa -1 litro.png"
+      ],
+      "descripcion": "Helado artesanal a base de yogur natural con fresa, elaborado con ingredientes 100 % naturales.",
+      "eslogan": "Sin conservantes • Endulzado con estevia",
+      "precio": 14.0,
+      "beneficios": [
+        "Elaborado con yogur natural",
+        "Fruta natural seleccionada",
+        "Sin conservantes ni colorantes",
+        "Con fermentos vivos beneficiosos"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "Pote 500 ml",
+          "precio": 14.0,
+          "imagen": "images/helado-fresa.png"
+        },
+        {
+          "etiqueta": "Pote 1 litro",
+          "precio": 26.0,
+          "imagen": "images/helado fresa -1 litro.png"
+        }
+      ]
+    },
+    {
+      "id": "helado-mango",
+      "nombre": "Helado de Yogur con Mango",
+      "categoria": "helados",
+      "imagen": "images/helado-mango.png",
+      "galeria": [
+        "images/helado-mango.png",
+        "images/helado mango -1 litro.png"
+      ],
+      "descripcion": "Helado artesanal a base de yogur natural con mango, preparado con fruta fresca cuidadosamente seleccionada.",
+      "eslogan": "100 % natural • Sin aditivos artificiales",
+      "precio": 14.0,
+      "beneficios": [
+        "Elaborado con yogur natural",
+        "Mango natural seleccionado",
+        "Sin conservantes ni saborizantes artificiales",
+        "Con fermentos vivos beneficiosos"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "Pote 500 ml",
+          "precio": 14.0,
+          "imagen": "images/helado-mango.png"
+        },
+        {
+          "etiqueta": "Pote 1 litro",
+          "precio": 26.0,
+          "imagen": "images/helado mango -1 litro.png"
+        }
+      ]
+    },
+    {
+      "id": "helado-arandano",
+      "nombre": "Helado de Yogur con Arándano",
+      "categoria": "helados",
+      "imagen": "images/helado-arandano.png",
+      "galeria": [
+        "images/helado-arandano.png",
+        "images/helado arandano-1 litro.png"
+      ],
+      "descripcion": "Helado artesanal a base de yogur natural con arándanos, elaborado con ingredientes naturales y de alta calidad.",
+      "eslogan": "Rico en antioxidantes naturales",
+      "precio": 15.0,
+      "beneficios": [
+        "Elaborado con yogur natural",
+        "Arándanos naturales",
+        "Sin conservantes ni colorantes",
+        "Con fermentos vivos beneficiosos"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "Pote 500 ml",
+          "precio": 15.0,
+          "imagen": "images/helado-arandano.png"
+        },
+        {
+          "etiqueta": "Pote 1 litro",
+          "precio": 28.0,
+          "imagen": "images/helado arandano-1 litro.png"
+        }
+      ]
+    },
+    {
+      "id": "helado-higo",
+      "nombre": "Helado de Yogur con Higo",
+      "categoria": "helados",
+      "imagen": "images/helado-higo.png",
+      "galeria": [
+        "images/helado-higo.png",
+        "images/helado higo-1 litro.png"
+      ],
+      "descripcion": "Helado artesanal a base de yogur natural con higos, elaborado con ingredientes naturales y de alta calidad.",
+      "eslogan": "Rico en antioxidantes naturales",
+      "precio": 15.0,
+      "beneficios": [
+        "Elaborado con yogur natural",
+        "Higos naturales",
+        "Sin conservantes ni colorantes",
+        "Con fermentos vivos beneficiosos"
+      ],
+      "presentaciones": [
+        {
+          "etiqueta": "Pote 500 ml",
+          "precio": 15.0,
+          "imagen": "images/helado-higo.png"
+        },
+        {
+          "etiqueta": "Pote 1 litro",
+          "precio": 28.0,
+          "imagen": "images/helado higo-1 litro.png"
+        }
+      ]
+    }
+  ],
+  "masVendidos": [
+    "yogurt-fresa",
+    "mermelada-fresa",
+    "kefir-original",
+    "yogurt-arandano",
+    "mermelada-higo"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "beneficios": [
+    "Descubre novedades cada semana.",
+    "Conoce las ediciones de temporada y nuevos sabores.",
+    "Entérate de las promociones y descuentos."
+  ],
+  "preguntasFrecuentes": [
+    {
+      "pregunta": "¿Sus productos contienen conservantes o colorantes?",
+      "respuesta": "No. Todos nuestros productos son elaborados con ingredientes 100 % naturales, sin conservantes, colorantes ni saborizantes artificiales. Además, son endulzados con estevia."
+    },
+    {
+      "pregunta": "¿Cómo puedo realizar un pedido?",
+      "respuesta": "Selecciona el producto que deseas y contáctanos mediante WhatsApp. Nuestro equipo te ayudará a coordinar el pedido, el pago y la entrega."
+    },
+    {
+      "pregunta": "¿Realizan delivery?",
+      "respuesta": "Sí. Contamos con servicio de delivery en Chiclayo, Lambayeque, Monsefú y zonas cercanas. También participamos en ferias y puntos de venta autorizados."
+    },
+    {
+      "pregunta": "¿Cómo debo conservar los productos?",
+      "respuesta": "Nuestros yogures, kéfir y helados deben mantenerse refrigerados para conservar su calidad y sus fermentos vivos. Las mermeladas también deben refrigerarse una vez abiertas."
+    },
+    {
+      "pregunta": "¿Qué es el kéfir?",
+      "respuesta": "El kéfir es una bebida fermentada elaborada con fermentos vivos que contribuyen al equilibrio de la microbiota y favorecen la salud digestiva."
+    },
+    {
+      "pregunta": "¿Cómo son los helados Vivo Verde?",
+      "respuesta": "Vivo Verde es nuestra línea de helados artesanales elaborados a base de yogur natural, fruta y agregados naturales, sin conservantes ni aditivos artificiales."
+    },
+    {
+      "pregunta": "¿Sus productos contienen azúcar refinada?",
+      "respuesta": "No. Nuestros productos son endulzados con estevia para ofrecer una alternativa más saludable sin perder el sabor natural de la fruta."
+    },
+    {
+      "pregunta": "¿Qué significa que tengan un enfoque de género?",
+      "respuesta": "Promovemos oportunidades laborales principalmente para mujeres, especialmente madres, contribuyendo a su desarrollo personal y económico mediante un ambiente de trabajo inclusivo y con igualdad de oportunidades."
+    },
+    {
+      "pregunta": "¿Puedo comprar para mi negocio o realizar pedidos al por mayor?",
+      "respuesta": "Sí. Atendemos pedidos para bodegas, minimarkets, cafeterías y otros negocios. Contáctanos por WhatsApp para recibir más información."
+    },
+    {
+      "pregunta": "¿Cómo puedo unirme a la comunidad Artesanal Perú?",
+      "respuesta": "Desde la sección Comunidad puedes unirte a nuestro canal oficial de WhatsApp y recibir promociones, novedades, recetas y noticias sobre nuestros productos."
+    }
+  ]
+}

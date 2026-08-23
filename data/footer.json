@@ -1,0 +1,30 @@
+{
+  "descripcion": "Lácteos y mermeladas artesanales del Perú. Comida real, hecha con propósito y bienestar.",
+  "redes": [
+    {
+      "icono": "instagram",
+      "usuario": "@peru.artesanal",
+      "enlace": "https://www.instagram.com/vivoverde.byartesanalperu/"
+    },
+    {
+      "icono": "facebook",
+      "usuario": "Artesanal",
+      "enlace": "https://www.facebook.com/share/1FeGQvktJQ/"
+    },
+    {
+      "icono": "tiktok",
+      "usuario": "@artesanal.per",
+      "enlace": "https://www.tiktok.com/@vivoverde.artesanalperu"
+    }
+  ],
+  "telefono": {
+    "etiqueta": "932 285 396",
+    "enlace": "tel:+51932285396"
+  },
+  "correo": {
+    "etiqueta": "artesanalperusa@gmail.com",
+    "enlace": "mailto:artesanalperusa@gmail.com"
+  },
+  "numeroWhatsapp": "51932285396",
+  "canalWhatsapp": "https://whatsapp.com/channel/artesanalperu"
+}

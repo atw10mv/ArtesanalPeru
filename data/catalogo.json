@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cat-helados",
+    "categoria": "helados",
+    "titulo": "Helados Vivo Verde",
+    "tituloCorto": "Helados",
+    "descripcion": "Helados artesanales a base de yogur natural, fruta fresca e ingredientes 100 % naturales.",
+    "icono": "helado",
+    "esHelado": true
+  },
+  {
+    "id": "cat-yogures",
+    "categoria": "yogures",
+    "titulo": "Yogures",
+    "tituloCorto": "Yogures",
+    "descripcion": "Yogures artesanales elabores con fruta natural, fermentos vivos y sin conservantes.",
+    "icono": "leche",
+    "esHelado": false
+  },
+  {
+    "id": "cat-mermeladas",
+    "categoria": "mermeladas",
+    "titulo": "Mermeladas",
+    "tituloCorto": "Mermeladas",
+    "descripcion": "Mermeladas artesanales preparadas con fruta natural y sin conservantes artificiales.",
+    "icono": "envase",
+    "esHelado": false
+  },
+  {
+    "id": "cat-kefir",
+    "categoria": "kefir",
+    "titulo": "Kéfir",
+    "tituloCorto": "Kéfir",
+    "descripcion": "Bebida fermentada elaborada artesanalmente con fermentos vivos que favorecen la salud digestiva.",
+    "icono": "gota",
+    "esHelado": false
+  }
+]

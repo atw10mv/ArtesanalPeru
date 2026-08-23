@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Artesanal Perú · Lácteos y Mermeladas</title>
+<meta name="description" content="Yogures, mermeladas, kéfir y helados artesanales del Perú. Comida real, hecha con propósito: enfoque de género y maquila social." />
+<meta name="theme-color" content="#2D5A27" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="images/icon-512.png" type="image/png" sizes="512x512" />
+<link rel="apple-touch-icon" href="images/apple-icon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+  <div class="envoltorio-app">
+    <!-- Navbar: contenido fijo, escrito directamente en HTML (no depende de JSON) -->
+    <header id="site-header" class="header">
+      <div class="header__barra">
+        <div class="header__grupo-marca">
+          <button type="button" aria-label="Abrir menú" data-accion="abrir-menu" class="header__boton-menu">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="24" height="24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+          </button>
+
+          <button type="button" data-accion="navegar" data-pagina="inicio" class="header__logo-marca" aria-label="Ir a Inicio">
+            <span class="header__logo-img-wrap">
+              <img src="images/logo.png" alt="Logo Artesanal Perú" />
+            </span>
+            <span class="header__nombre">Artesanal Perú</span>
+          </button>
+        </div>
+
+        <nav class="header__nav">
+          <button type="button" data-accion="navegar" data-pagina="inicio" data-enlace-nav class="header__nav-link header__nav-link--activo">
+            Inicio
+          </button>
+          <button type="button" data-accion="navegar" data-pagina="nosotros" data-enlace-nav class="header__nav-link">
+            Nosotros
+          </button>
+          <button type="button" data-accion="navegar" data-pagina="catalogo" data-enlace-nav class="header__nav-link">
+            Catálogo
+          </button>
+          <button type="button" data-accion="navegar" data-pagina="comunidad" data-enlace-nav class="header__nav-link">
+            Comunidad
+          </button>
+          <button type="button" data-accion="navegar" data-pagina="noticias" data-enlace-nav class="header__nav-link">
+            Noticias
+          </button>
+        </nav>
+
+        <div class="header__buscador">
+          <div class="header__buscador-relativo">
+            <label class="header__buscador-caja">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16" style="color:#2D5A27"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+              <input id="busqueda-escritorio" type="search" autocomplete="off" placeholder="Buscar..." class="header__buscador-input" />
+            </label>
+            <div id="resultados-busqueda-escritorio" class="header__resultados-busqueda oculto"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Contenedor del menú móvil: se llena/vacía por JS para conservar la animación de entrada -->
+    <div id="contenedor-menu-movil"></div>
+
+    <main id="site-main"></main>
+
+    <div id="site-footer"></div>
+    <div id="whatsapp-flotante"></div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
