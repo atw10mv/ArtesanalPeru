@@ -891,6 +891,7 @@ body {
   font-size: 10px;
   font-weight: 600;
   color: var(--color-blanco);
+  text-align: center;
   transition: background-color 0.15s ease;
 }
 .tarjeta-producto__boton-detalles:hover {
